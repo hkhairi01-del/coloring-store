@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+[dir=rtl] body,[dir=rtl] .font-display{font-family:var(--f-ar),sans-serif}
+:focus-visible{outline:2px solid #2E2B4F;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
