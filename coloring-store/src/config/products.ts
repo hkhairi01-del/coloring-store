@@ -20,7 +20,7 @@ export const products:Product[]=[{
   title:{en:"Wild Friends Coloring Book",fr:"Wild Friends, livre de coloriage",ar:"كتاب تلوين الأصدقاء البرّيين"},
   subtitle:{en:"40 animal pages to colour",fr:"40 pages d'animaux à colorier",ar:"٤٠ صفحة حيوانات للتلوين"},
   description:{en:"A friendly collection of animal scenes with bold outlines, easy for small hands to colour.",fr:"Une collection d'animaux au trait épais, facile à colorier pour les petites mains.",ar:"مجموعة ودّية من مشاهد الحيوانات بخطوط واضحة يسهل على الأيدي الصغيرة تلوينها."},
-  cover:"/books/22.jpg",previews:["/books/p1.svg","/books/p2.svg","/books/p3.svg"],
+  cover:"/books/22.jpg",previews:["/books/6.jpg","/books/1.jpg","/books/21.jpg"],
   ageRange:"3–7",pageCount:40,format:"digital",defaultCurrency:"USD",
   prices:{USD:9.99,EUR:8.99,GBP:7.99},stripePriceId:process.env.STRIPE_PRICE_ID||"price_REPLACE_ME",file:"wild-friends.pdf",
   includes:[{en:"40 printable pages (PDF)",fr:"40 pages imprimables (PDF)",ar:"٤٠ صفحة قابلة للطباعة (PDF)"},{en:"Print as many times as you like at home",fr:"Imprimez-le autant de fois que vous voulez",ar:"اطبعه في المنزل عدد المرات التي تريد"}],
