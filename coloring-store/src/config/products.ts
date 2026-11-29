@@ -1,4 +1,3 @@
-
 export type L = Partial<Record<string, string>>;
 
 export const pick = (v: L, l: string) =>
@@ -7,11 +6,9 @@ export const pick = (v: L, l: string) =>
 export const site = {
   brand: "Little Hues",
   email: "hello@yourdomain.com",
-
   social: {
     Instagram: "https://instagram.com/yourbrand",
   } as Record<string, string>,
-
   policies: {
     privacy: "/policies/privacy",
     terms: "/policies/terms",
@@ -54,7 +51,6 @@ const CUR: Record<string, string> = {
   US: "USD",
   CA: "CAD",
   GB: "GBP",
-
   FR: "EUR",
   DE: "EUR",
   ES: "EUR",
@@ -89,27 +85,27 @@ export function pickCurrency(
 
 export const products: Product[] = [
   {
-    id: "wild-friends",
-    slug: "wild-friends",
+    id: "new-year-adventure",
+    slug: "new-year-adventure",
 
     title: {
-      en: "Wild Friends Coloring Book",
-      fr: "Wild Friends – Livre de Coloriage",
-      ar: "كتاب تلوين الأصدقاء البرّيين",
+      en: "New Year Adventure – Story & Coloring Book",
+      fr: "New Year Adventure – Histoire et livre de coloriage",
+      ar: "مغامرة رأس السنة – قصة وكتاب تلوين",
     },
 
     subtitle: {
-      en: "40 adorable animal coloring pages for little artists",
-      fr: "40 adorables pages de coloriage pour les petits artistes",
-      ar: "40 صفحة ممتعة لتلوين الحيوانات للأطفال الصغار",
+      en: "A magical New Year's story with 21 pages of fun for little adventurers",
+      fr: "Une histoire magique du Nouvel An avec 21 pages de plaisir pour les petits aventuriers",
+      ar: "قصة ساحرة عن رأس السنة مع 21 صفحة ممتعة للأطفال الصغار",
     },
 
     description: {
-      en: "Make screen-free moments more creative with Wild Friends! This delightful animal coloring book features 40 printable pages filled with friendly animal illustrations and clear, bold outlines. Designed for little hands, it gives children ages 3–7 a fun way to explore colors, express their creativity and enjoy imaginative activities at home. Download your PDF and start coloring whenever you like.",
+      en: "Step into a magical New Year's Eve adventure! In Snowy Square, the celebration is about to begin when something unexpected happens: the giant Clock Tower suddenly freezes, snowflakes stop in mid-air, and the Golden Key becomes the key to saving the celebration. Join the adventure through a charming story and creative coloring activities. Made for children ages 3–7, this digital PDF brings storytelling and creativity together in one fun experience.",
 
-      fr: "Transformez les moments sans écran en instants créatifs avec Wild Friends ! Ce livre de coloriage propose 40 pages imprimables remplies d'adorables animaux et de contours bien visibles. Conçu pour les petites mains, il invite les enfants de 3 à 7 ans à découvrir les couleurs, développer leur créativité et profiter d'activités amusantes à la maison. Téléchargez votre PDF et commencez à colorier quand vous le souhaitez.",
+      fr: "Plongez dans une aventure magique du réveillon du Nouvel An ! Sur la place enneigée, la fête est sur le point de commencer lorsqu'un événement inattendu se produit : la grande horloge s'arrête, les flocons restent suspendus dans les airs et la Clé d'Or devient essentielle pour sauver la célébration. Découvrez une histoire captivante accompagnée d'activités de coloriage créatives. Conçu pour les enfants de 3 à 7 ans, ce PDF numérique réunit imagination, lecture et créativité.",
 
-      ar: "اجعلوا أوقات الأطفال بعيداً عن الشاشات أكثر متعة وإبداعاً مع كتاب Wild Friends! يضم هذا الكتاب 40 صفحة قابلة للطباعة، مليئة برسومات الحيوانات اللطيفة والخطوط الواضحة. صُمم للأطفال من عمر 3 إلى 7 سنوات ليستمتعوا بالألوان والتعبير عن خيالهم وقضاء أوقات إبداعية في المنزل. حمّلوا ملف PDF وابدؤوا التلوين في أي وقت.",
+      ar: "استعدوا لخوض مغامرة ساحرة في ليلة رأس السنة! في ساحة الثلوج، كان الجميع ينتظر الاحتفال الكبير، لكن حدث أمر غير متوقع: توقفت ساعة البرج العملاقة، وتجمدت رقاقات الثلج في الهواء، وأصبح المفتاح الذهبي هو الأمل لإنقاذ الاحتفال. انضموا إلى هذه القصة الممتعة واستمتعوا بأنشطة التلوين الإبداعية. كتاب رقمي بصيغة PDF مناسب للأطفال من عمر 3 إلى 7 سنوات، يجمع بين الحكاية والخيال والإبداع.",
     },
 
     cover: "/books/22.jpg",
@@ -121,123 +117,113 @@ export const products: Product[] = [
     ],
 
     ageRange: "3–7",
-    pageCount: 40,
-
+    pageCount: 21,
     format: "digital",
-
     defaultCurrency: "USD",
 
     prices: {
-      USD: 9.99,
-      EUR: 8.99,
-      GBP: 7.99,
+      USD: 5.99,
+      EUR: 5.49,
+      GBP: 4.99,
     },
 
     stripePriceId:
       process.env.STRIPE_PRICE_ID || "",
 
-    file: "wild-friends.pdf",
+    file: "It was 1100 PM on New Year’s Eve in Snowy Square, and everyone was waiting for the big celebration. Suddenly—CLANK! The giant Clock Tower froze, snowflakes stopped in mid-air, and the Golden Key w.pdf",
 
     includes: [
       {
-        en: "40 adorable printable animal coloring pages",
-        fr: "40 adorables pages de coloriage d'animaux à imprimer",
-        ar: "40 صفحة تلوين للحيوانات قابلة للطباعة",
+        en: "A magical New Year's adventure story",
+        fr: "Une histoire magique d'aventure du Nouvel An",
+        ar: "قصة مغامرة ساحرة عن رأس السنة",
       },
       {
-        en: "Instant PDF download after confirmed payment",
-        fr: "Téléchargement PDF après confirmation du paiement",
-        ar: "تحميل ملف PDF بعد تأكيد الدفع",
+        en: "21 pages of story and coloring fun",
+        fr: "21 pages d'histoire et de coloriage",
+        ar: "21 صفحة من القصة والتلوين الممتع",
       },
       {
-        en: "Print at home whenever you want",
-        fr: "Imprimez à la maison quand vous le souhaitez",
-        ar: "اطبع الصفحات في المنزل وقتما تشاء",
+        en: "Digital PDF format for easy access",
+        fr: "Format PDF numérique facile à télécharger",
+        ar: "ملف PDF رقمي سهل التحميل",
       },
       {
-        en: "A fun screen-free activity for children",
-        fr: "Une activité amusante sans écran pour les enfants",
-        ar: "نشاط ممتع للأطفال بعيداً عن الشاشات",
+        en: "A creative activity for children ages 3–7",
+        fr: "Une activité créative pour les enfants de 3 à 7 ans",
+        ar: "نشاط إبداعي للأطفال من عمر 3 إلى 7 سنوات",
+      },
+      {
+        en: "Print the pages at home",
+        fr: "Imprimez les pages à la maison",
+        ar: "اطبعوا الصفحات في المنزل",
       },
     ],
 
     faq: [
       {
         q: {
-          en: "How will I receive my coloring book?",
-          fr: "Comment vais-je recevoir mon livre ?",
-          ar: "كيف سأحصل على كتاب التلوين؟",
+          en: "What is included in this book?",
+          fr: "Que contient ce livre ?",
+          ar: "ماذا يحتوي هذا الكتاب؟",
         },
-
         a: {
-          en: "Your coloring book is a digital PDF. Once your payment is confirmed, you will receive access to a download link on the confirmation page.",
-          fr: "Votre livre est un fichier PDF numérique. Dès que votre paiement est confirmé, vous aurez accès à un lien de téléchargement sur la page de confirmation.",
-          ar: "كتاب التلوين عبارة عن ملف PDF رقمي. بعد تأكيد الدفع، ستحصل على رابط التحميل في صفحة تأكيد الطلب.",
+          en: "New Year Adventure is a digital story and coloring book with 21 pages of New Year's fun for children.",
+          fr: "New Year Adventure est un livre numérique qui combine une histoire et des activités de coloriage sur 21 pages.",
+          ar: "كتاب New Year Adventure هو كتاب رقمي يجمع بين قصة وأنشطة تلوين ممتعة في 21 صفحة للأطفال.",
         },
       },
-
+      {
+        q: {
+          en: "How will I receive my book?",
+          fr: "Comment vais-je recevoir mon livre ?",
+          ar: "كيف سأحصل على الكتاب؟",
+        },
+        a: {
+          en: "After your payment is successfully confirmed, you will be able to access the PDF download.",
+          fr: "Après confirmation de votre paiement, vous pourrez accéder au téléchargement du fichier PDF.",
+          ar: "بعد تأكيد الدفع بنجاح، ستتمكن من الوصول إلى رابط تحميل ملف PDF.",
+        },
+      },
       {
         q: {
           en: "Is this a physical book?",
           fr: "S'agit-il d'un livre physique ?",
-          ar: "هل هذا كتاب ورقي يتم توصيله؟",
+          ar: "هل هذا كتاب ورقي؟",
         },
-
         a: {
-          en: "No. This is a digital product. No physical book will be shipped. You can download the PDF and print the pages at home.",
-          fr: "Non. Il s'agit d'un produit numérique. Aucun livre physique ne sera expédié. Vous pouvez télécharger le PDF et imprimer les pages chez vous.",
-          ar: "لا، هذا منتج رقمي وليس كتاباً ورقياً. لن يتم إرسال أي منتج عبر التوصيل. يمكنك تحميل ملف PDF وطباعة الصفحات في المنزل.",
+          en: "No. This is a digital PDF product. No physical book will be shipped.",
+          fr: "Non. Il s'agit d'un produit numérique au format PDF. Aucun livre physique ne sera expédié.",
+          ar: "لا، هذا منتج رقمي بصيغة PDF، ولن يتم إرسال كتاب ورقي.",
         },
       },
-
       {
         q: {
           en: "What age is this book suitable for?",
-          fr: "À partir de quel âge ce livre est-il adapté ?",
+          fr: "À quel âge ce livre convient-il ?",
           ar: "ما العمر المناسب لهذا الكتاب؟",
         },
-
         a: {
-          en: "Wild Friends is designed for children ages 3–7, with friendly animal illustrations and clear outlines.",
-          fr: "Wild Friends est conçu pour les enfants de 3 à 7 ans, avec des illustrations d'animaux et des contours bien visibles.",
-          ar: "كتاب Wild Friends مناسب للأطفال من عمر 3 إلى 7 سنوات، ويتميز برسومات حيوانات لطيفة وخطوط واضحة.",
+          en: "The book is designed for children ages 3–7.",
+          fr: "Ce livre est conçu pour les enfants de 3 à 7 ans.",
+          ar: "هذا الكتاب مناسب للأطفال من عمر 3 إلى 7 سنوات.",
         },
       },
-
       {
         q: {
-          en: "How many pages are included?",
-          fr: "Combien de pages sont incluses ?",
-          ar: "كم عدد الصفحات الموجودة؟",
+          en: "Can I print the pages?",
+          fr: "Puis-je imprimer les pages ?",
+          ar: "هل يمكنني طباعة الصفحات؟",
         },
-
         a: {
-          en: "The book includes 40 printable coloring pages.",
-          fr: "Le livre comprend 40 pages de coloriage à imprimer.",
-          ar: "يحتوي الكتاب على 40 صفحة تلوين قابلة للطباعة.",
-        },
-      },
-
-      {
-        q: {
-          en: "Can I print the pages at home?",
-          fr: "Puis-je imprimer les pages chez moi ?",
-          ar: "هل يمكنني طباعة الصفحات في المنزل؟",
-        },
-
-        a: {
-          en: "Yes! Download the PDF and print the pages using standard A4 or US Letter paper.",
-          fr: "Oui ! Téléchargez le PDF et imprimez les pages sur du papier A4 ou Letter standard.",
-          ar: "نعم! حمّل ملف PDF واطبع الصفحات باستخدام ورق A4 أو US Letter العادي.",
+          en: "Yes. You can download the PDF and print its pages at home.",
+          fr: "Oui. Vous pouvez télécharger le PDF et imprimer ses pages à la maison.",
+          ar: "نعم، يمكنك تحميل ملف PDF وطباعة صفحاته في المنزل.",
         },
       },
     ],
 
-    // Keep this empty until you have genuine customer reviews.
     testimonials: [],
-
-    // Add an offer only when a real promotion is active.
-    // The displayed price must match the actual Stripe price.
   },
 ];
 
